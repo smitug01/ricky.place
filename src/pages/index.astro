@@ -29,26 +29,46 @@ const sectionEducation: { school: string; department: string; degree: string; pe
 	}
 ];
 
-const sectionWorking: { company: string; title: string; date: string }[] = [
+type WorkBU = { company: string; date: string; roles: { title: string; date: string }[] };
+type WorkEntry =
+	| { group: string; date: string; bus: WorkBU[] }
+	| { company: string; date: string; roles: { title: string; date: string }[] };
+
+const sectionWorking: WorkEntry[] = [
 	{
-		company: "ONESLEEVE (SG) PTE. LTD (Cymetrics)",
-		title: "Intern Security Engineer",
-		date: "2025 - Now"
+		group: "AIFT Enterprise",
+		date: "Jan 2024 - Now",
+		bus: [
+			{
+				company: "ONESLEEVE (SG) PTE. LTD, TAIWAN BRANCH",
+				date: "Jul 2025 - Now",
+				roles: [
+					{ title: "Security Engineer", date: "Mar 2026 - Now" },
+					{ title: "Intern Security Engineer", date: "Jul 2025 - Mar 2026" }
+				]
+			},
+			{
+				company: "ONEDEGREE HONG KONG LIMITED, TAIWAN BRANCH",
+				date: "Jan 2024 - Mar 2026",
+				roles: [{ title: "Intern Network Engineer", date: "Jan 2024 - Mar 2026" }]
+			}
+		]
 	},
 	{
-		company: "ONEDEGREE HONG KONG LIMITED (Taiwan Branch)",
-		title: "Intern Network Engineer",
-		date: "2024 - Now"
-	},
-	{
-		company: "Simple Information, Inc.",
-		title: "Founder & Technical Project Manager",
-		date: "2024 - Now"
-	},
-	{
-		company: "404 Network Information Co.",
-		title: "Co-Founder & Network Engineer",
-		date: "2021 - Now"
+		group: "Simple Information",
+		date: "Jul 2021 - Now",
+		bus: [
+			{
+				company: "Simple Information, Inc.",
+				date: "Aug 2024 - Now",
+				roles: [{ title: "Founder & Technical Project Manager", date: "Aug 2024 - Now" }]
+			},
+			{
+				company: "404 Network Information Co.",
+				date: "Jul 2021 - Aug 2024",
+				roles: [{ title: "Co-Founder & Network Engineer", date: "Jul 2021 - Aug 2024" }]
+			}
+		]
 	}
 ];
 
@@ -90,6 +110,27 @@ const sectionCertifications: { title: string; alias?: string; issuer: string; da
 		issuer: "Ministry of Labor (Taiwan)",
 		date: "July 2023",
 		id: "120-0292806"
+	}
+];
+
+const sectionCVE: { id: string; product: string; type: string; cvss: { v40?: number; v31?: number; v20?: number } }[] = [
+	{
+		id: "CVE-2026-2904",
+		product: "UTT HiPER 810G",
+		type: "Buffer Overflow",
+		cvss: { v40: 8.7, v31: 8.8, v20: 9 }
+	},
+	{
+		id: "CVE-2026-2911",
+		product: "Tenda FH451",
+		type: "Buffer Overflow",
+		cvss: { v40: 8.7, v31: 8.8, v20: 9 }
+	},
+	{
+		id: "CVE-2026-2963",
+		product: "Jinhe OA C6",
+		type: "SQL Injection",
+		cvss: { v40: 5.3, v31: 6.3, v20: 6.5 }
 	}
 ];
 
@@ -161,24 +202,24 @@ const sectionPresentation: { desc: string; title: string }[] = [
 
 const sectionCommunityConference: { title: string; year: string }[] = [
 	{
-		title: "SCINT 北台灣學生資訊社群",
-		year: "2022 - 2023"
-	},
-	{
-		title: "Conference for Open Source Coders",
-		year: "2023 - 2025"
-	},
-	{
 		title: "Students’ Information Technology Conference",
-		year: "2023 - 2025"
+		year: "2023 - Now"
+	},
+		{
+		title: "Conference for Open Source Coders",
+		year: "2023 - Now"
+	},
+	{
+		title: "SITCON Camp (SITCON 夏令營)",
+		year: "2025 - Now"
 	},
 	{
 		title: "ARIN 53 (Hosted by American Registry for Internet Numbers)",
 		year: "2023"
 	},
 	{
-		title: "SITCON Camp 2025",
-		year: "2025"
+		title: "SCINT 北台灣學生資訊社群",
+		year: "2022 - 2023"
 	}
 ];
 ---
@@ -187,9 +228,10 @@ const sectionCommunityConference: { title: string; year: string }[] = [
 	<section>
 		<h1 class="title mb-6">Whoami</h1>
 		<p class="mb-4">
-			Hi, I'm Ricky from Keelung & Taipei, focusing on infrastructure and networking. 
-			Currently, I work as an Intern Network Engineer at OneDegree while learning 
-			Web, Misc, and Blue Team skills in the CTF and Information Security field.
+			Hi, I'm Ricky from Keelung & Taipei, with a background in networking and infrastructure
+			that has evolved into a focus on information security. Currently, I work as a Security
+			Engineer at Cymetrics, and I'm also a founder of Simple Information. My interests span
+			vulnerability research, Blue Team operations, and CTF competitions.
 		</p>
 		<div class="mb-6">
 			<strong class="block mb-4">Education:</strong>
@@ -211,16 +253,58 @@ const sectionCommunityConference: { title: string; year: string }[] = [
 		<h2 class="title mb-4 text-xl">Working Experiences</h2>
 		<dl class="space-y-4">
 			{
-				sectionWorking.map(({ company, title, date }) => (
-					<div class="flex flex-col gap-2 sm:flex-row justify-between">
-						<dt>
-							<span class="font-semibold">{company}</span>
-							<br />
-							<span>{title}</span>
-						</dt>
-						<dd class="text-right">{date}</dd>
-					</div>
-				))
+				sectionWorking.map((entry) =>
+					"group" in entry ? (
+						<div>
+							<div class="flex flex-col gap-2 sm:flex-row justify-between">
+								<dt class="font-semibold">{entry.group}</dt>
+								<dd class="text-right">{entry.date}</dd>
+							</div>
+							<div class="ml-1 my-3 border-l-2 border-gray-300 dark:border-gray-600 pl-4 space-y-4">
+								{entry.bus.map(({ company, date, roles }) => (
+									<div>
+										<div class="flex flex-col gap-1 sm:flex-row justify-between">
+											<span class="font-medium">{company}</span>
+											<span class="text-sm text-right">{date}</span>
+										</div>
+										<div class="ml-1 mt-2 border-l-2 border-gray-200 dark:border-gray-700 pl-3 space-y-2">
+											{roles.map((role) => (
+												<div>
+													<span>{role.title}</span>
+													<span class="block text-sm text-gray-500 dark:text-gray-400">{role.date}</span>
+												</div>
+											))}
+										</div>
+									</div>
+								))}
+							</div>
+						</div>
+					) : entry.roles.length === 1 ? (
+						<div class="flex flex-col gap-2 sm:flex-row justify-between">
+							<dt>
+								<span class="font-semibold">{entry.company}</span>
+								<br />
+								<span>{entry.roles[0].title}</span>
+							</dt>
+							<dd class="text-right">{entry.date}</dd>
+						</div>
+					) : (
+						<div>
+							<div class="flex flex-col gap-2 sm:flex-row justify-between">
+								<dt class="font-semibold">{entry.company}</dt>
+								<dd class="text-right">{entry.date}</dd>
+							</div>
+							<div class="ml-1 my-3 border-l-2 border-gray-300 dark:border-gray-600 pl-4 space-y-3">
+								{entry.roles.map((role) => (
+									<div>
+										<span>{role.title}</span>
+										<span class="block text-sm text-gray-500 dark:text-gray-400">{role.date}</span>
+									</div>
+								))}
+							</div>
+						</div>
+					)
+				)
 			}
 		</dl>
 	</section>
@@ -242,6 +326,35 @@ const sectionCommunityConference: { title: string; year: string }[] = [
 							{id && <span class="block text-sm">Certificate ID: {id}</span>}
 						</dt>
 						<dd class="text-right whitespace-nowrap">{date}</dd>
+					</div>
+				))
+			}
+		</dl>
+	</section>
+
+	<section class="mt-16">
+		<h2 class="title mb-4 text-xl">Vulnerability Discovery</h2>
+		<dl class="space-y-4">
+			{
+				sectionCVE.map(({ id, product, type, cvss }) => (
+					<div class="flex flex-col gap-2 sm:flex-row justify-between">
+						<dt class="flex-grow">
+							<a
+								class="cactus-link font-semibold"
+								href={`https://www.cve.org/CVERecord?id=${id}`}
+								rel="noreferrer"
+								target="_blank"
+							>
+								{id}
+							</a>
+							<span class="block">{product} — {type}</span>
+							<span class="block text-sm text-gray-500 dark:text-gray-400">
+								CVSS{cvss.v40 !== undefined ? ` 4.0: ${cvss.v40}` : ""}
+								{cvss.v31 !== undefined ? ` / 3.1: ${cvss.v31}` : ""}
+								{cvss.v20 !== undefined ? ` / 2.0: ${cvss.v20}` : ""}
+							</span>
+						</dt>
+						<dd class="text-right whitespace-nowrap">2026</dd>
 					</div>
 				))
 			}
