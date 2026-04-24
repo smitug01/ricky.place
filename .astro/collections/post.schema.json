@@ -1,85 +1,66 @@
 {
-  "$ref": "#/definitions/post",
-  "definitions": {
-    "post": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "coverImage": {
       "type": "object",
       "properties": {
-        "coverImage": {
-          "type": "object",
-          "properties": {
-            "alt": {
-              "type": "string"
-            },
-            "src": {
-              "type": "string"
-            }
-          },
-          "required": [
-            "alt",
-            "src"
-          ],
-          "additionalProperties": false
-        },
-        "description": {
-          "type": "string",
-          "minLength": 50,
-          "maxLength": 160
-        },
-        "draft": {
-          "type": "boolean",
-          "default": false
-        },
-        "ogImage": {
+        "alt": {
           "type": "string"
         },
-        "publishDate": {
-          "anyOf": [
-            {
-              "type": "string"
-            },
-            {
-              "anyOf": [
-                {
-                  "type": "string",
-                  "format": "date-time"
-                },
-                {
-                  "type": "string",
-                  "format": "date"
-                },
-                {
-                  "type": "integer",
-                  "format": "unix-time"
-                }
-              ]
-            }
-          ]
-        },
-        "tags": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "default": []
-        },
-        "title": {
-          "type": "string",
-          "maxLength": 60
-        },
-        "updatedDate": {
-          "type": "string"
-        },
-        "$schema": {
+        "src": {
           "type": "string"
         }
       },
       "required": [
-        "description",
-        "publishDate",
-        "title"
-      ],
-      "additionalProperties": false
+        "alt",
+        "src"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 50,
+      "maxLength": 160
+    },
+    "draft": {
+      "default": false,
+      "type": "boolean"
+    },
+    "ogImage": {
+      "type": "string"
+    },
+    "publishDate": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "string",
+          "format": "date-time"
+        }
+      ]
+    },
+    "tags": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 60
+    },
+    "updatedDate": {
+      "type": "string"
+    },
+    "$schema": {
+      "type": "string"
     }
   },
-  "$schema": "http://json-schema.org/draft-07/schema#"
+  "required": [
+    "description",
+    "publishDate",
+    "title"
+  ]
 }
