@@ -74,6 +74,13 @@ const sectionWorking: WorkEntry[] = [
 
 const sectionCertifications: { title: string; alias?: string; issuer: string; date: string; id?: string }[] = [
 	{
+		title: "CompTIA Cybersecurity Analyst+",
+		alias: "CySA+, CS0-003",
+		issuer: "CompTIA, The Computing Technology Industry Association",
+		id: "ad580f28eb9b4ff5bb8015bf1e942801",
+		date: "May 2026"
+	},
+	{
 		title: "Cisco Certified Cybersecurity Associate",
 		alias: "Cisco Certified Network CyberOps Associate, CBROPS, Cybersecurity-A",
 		issuer: "Cisco Systems, Inc.",
@@ -135,6 +142,12 @@ const sectionCVE: { id: string; product: string; type: string; cvss: { v40?: num
 ];
 
 const sectionContest: { [year: string]: { title: string; desc: string; href?: string }[] } = {
+	"2026": [
+		{
+			title: "CyberSec CyberRange, 6rd Place",
+			desc: "(Hosted by iThome & TRAPA, Solo)"
+		}
+	],
 	"2025": [
 		{		
 			title: "AIS3 EOF 進階資安攻防演練, 最佳藍色小精靈獎",
@@ -151,7 +164,7 @@ const sectionContest: { [year: string]: { title: string; desc: string; href?: st
 			desc: "(試申論 Chat GPT 對高中職生的學涯及職涯抉擇之影響, Write with Team)"
 		},
 		{		
-			title: "台北市性別平等小論文競賽, Excellent Work",
+			title: "臺北市性別平等小論文競賽, Excellent Work",
 			desc: "(解析網路社交平台: 性別暴力蔓延之地? 以「霸社」為鑑, Write with Team)"
 		},
 		{		
