@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/smitug01/ -name \"Untitled*\" 2>/dev/null | head -10)",
+      "Read(//Users/smitug01/**)"
+    ],
+    "additionalDirectories": [
+      "/Users/smitug01/Downloads"
+    ]
+  }
+}

@@ -74,6 +74,10 @@ export default {
 						hr: {
 							borderTopStyle: "dashed",
 						},
+						img: {
+							height: "auto",
+							width: "100%",
+						},
 						strong: {
 							fontWeight: "700",
 						},
