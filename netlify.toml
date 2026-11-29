@@ -1,2 +1,18 @@
 [build]
   command = 'pnpm build'
+
+# Old post URLs (renamed Nov 2026)
+[[redirects]]
+  from = "/posts/contest-aegis-20240914/"
+  to = "/posts/aegis-ctf-2024-writeup-20240914/"
+  status = 301
+
+[[redirects]]
+  from = "/posts/journey-ntust-to-ntnu-20250705/"
+  to = "/posts/from-ntust-to-ntnu-20250705/"
+  status = 301
+
+[[redirects]]
+  from = "/posts/that-thanks-be-to-heaven-20260705/"
+  to = "/posts/then-let-me-thank-heaven-20260709/"
+  status = 301

@@ -1,6 +1,6 @@
 ---
 title: "Aegis CTF 2024 Writeup"
-description: "This post contains the writeup for the Aegis CTF 2024 competition."
+description: "Writeups for two Aegis CTF 2024 challenges: JSFBOX, a symbols-only JavaScript eval escape, and Eazy Jail, a two-stage Python and JavaScript jail."
 publishDate: "14 Sep 2024"
 tags: ["aegis", "ctf", "writeup"]
 draft: false
@@ -8,10 +8,9 @@ draft: false
 
 ### WEB - 1. JSFBOX
 
-題目中提供一個網頁，只能輸入符號 (Symbol)，有提供原始碼，
-要讓網頁爆出 Flag。
+The challenge provides a web page that only accepts symbols as input, along with its source code. The goal is to make the server reveal the flag.
 
-#### 題目
+#### Challenge
 
 ```
 const express = require('express');
@@ -82,16 +81,15 @@ function validateString(input) {
 
 ```
 
-#### 解法
+#### Solution
 
-使用 eval 函數對比，可以直接帶入 res.send(fa)，就能成功把 Flag 搞出來。
+The server runs `eval()` twice: once on our input, and again on the string that the first `eval()` returns. That means the input only needs to evaluate to the string `res.send(fa)`. The second `eval()` then runs it and sends us the flag.
 
-題目既然只能用 symbols 作為輸入，那第一步就聯想到 JSFuck，
-但原生 JSFuck 產生器會有很多符號，需要自己改良跟運用他比較寬鬆的 regex。
+Since the input may contain only symbols, JSFuck comes to mind first. The stock JSFuck generator uses more distinct symbols than the limits allow, though, so I had to adapt its output and take advantage of the fairly loose regex (it only rejects word characters and `=`).
 
 ```
 (!![]+[])[+!+[]] + // r
-(!![]+[])[!+[]+!+[]+!+[]] + // r
+(!![]+[])[!+[]+!+[]+!+[]] + // e
 (![]+[])[+!+[]+!+[]+!+[]] + // s
 "." + // .
 (![]+[])[+!+[]+!+[]+!+[]] + // s
@@ -105,14 +103,13 @@ function validateString(input) {
 
 ### MISC - 1. Eazy Jail
 
-題目有分兩個 Stage, 分別是 Python 跟 JS，
-第一個 Stage，是在 Python int(input) 的情況下，
-要分別用 1, 3, 4, 6, 7, 8, 10, 11 長度的輸入解出 2。
+The challenge has two stages: one in Python and one in JavaScript.
 
-第二個 Stage，是在 JS 的請況下，
-要同時滿足 Number(input) 跟 safeEval(input) 分別為 1024 與 532。
+In Stage 1, the input is evaluated as `int(input)`, and we have to produce `2` using inputs of length 1, 3, 4, 6, 7, 8, 10, and 11.
 
-#### 題目
+In Stage 2, the same input must make `Number(input)` equal `1024` and `safeEval(input)` equal `532`.
+
+#### Challenge
 
 ```
 import os
@@ -263,8 +260,8 @@ function displayError() {
 }
 ```
 
-#### 解法
+#### Solution
 
-第一個 Stage: [ 2, "2", b"2", f"{2}", """2""", f"""2""", f"""{2}""", f"{f"{2}"}" ]
+Stage 1: `2`, `"2"`, `b"2"`, `f"{2}"`, `"""2"""`, `f"""2"""`, `f"""{2}"""`, `f"{f"{2}"}"`. The last one reuses the same quotes inside an f-string, which needs Python 3.12 or later.
 
-第二個 Stage: 運用新版 JS Number(input) 不會辨識進位的特性，使用 01024 讓他取得 1024, 後面 safeEval(input) 時會辨識進為八進位，1024 即為 532，可滿足兩個條件。
+Stage 2: Use `01024`. `Number()` parses strings as decimal and ignores the leading zero, so it returns `1024`. `safeEval()` passes the input to `new Function()`, which runs in non-strict mode, where a leading zero makes a legacy octal literal. Octal `1024` is `532` in decimal, so both checks pass.
