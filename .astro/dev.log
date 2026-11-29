@@ -1,0 +1,90 @@
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"Generated 12ms","label":"types","level":"info"}
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"Syncing content","label":"content","level":"info"}
+{"message":"Astro config changed","label":"content","level":"info"}
+{"message":"Content config changed","label":"content","level":"info"}
+{"message":"Astro version changed","label":"content","level":"info"}
+{"message":"Clearing content store","label":"content","level":"info"}
+{"message":"Synced content","label":"content","level":"info"}
+{"message":"Re-optimizing dependencies because lockfile has changed","label":"vite","level":"info"}
+{"message":" astro  v7.4.13 ready in 3836 ms\n┃ Local    http://localhost:4321/\n┃ Network  use --host to expose","label":"SKIP_FORMAT","level":"info"}
+{"message":"watching for file changes...","label":null,"level":"info"}
+{"message":"[optimizer] bundling dependencies...","label":"vite","level":"info"}
+{"message":"Failed to load icons from \"src/icons\": ENOENT: no such file or directory, scandir 'src/icons/'","label":"astro-icon","level":"warn"}
+{"message":"[200] / 94ms","label":null,"level":"info"}
+{"message":"[404] /icon.svg 31ms","label":null,"level":"info"}
+No webmention api token specified in .env
+{"message":"[200] /posts/then-let-me-thank-heaven-20260709/ 23ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 4ms","label":null,"level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 3ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 3ms","label":null,"level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 3ms","label":null,"level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 5ms","label":null,"level":"info"}
+{"message":"[200] /posts/from-ntust-to-ntnu-20250705/ 5ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 5ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 15ms","label":null,"level":"info"}
+{"message":"[200] /posts/from-ntust-to-ntnu-20250705/ 65ms","label":null,"level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 9ms","label":null,"level":"info"}
+{"message":"[200] /posts/and-then-20261231/ 5ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 5ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from a-year-of-firsts-20261130.md","label":"glob-loader","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from a-year-of-firsts-20261130.md","label":"glob-loader","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from a-year-of-firsts-20261130.md","label":"glob-loader","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from a-year-of-firsts-20261130.md","label":"glob-loader","level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 7ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 3ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 11ms","label":null,"level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 10ms","label":null,"level":"info"}
+{"message":"[200] / 19ms","label":null,"level":"info"}
+{"message":"[200] / 7ms","label":null,"level":"info"}
+{"message":"[200] /posts/then-let-me-thank-heaven-20260709/ 4ms","label":null,"level":"info"}
+{"message":"[200] /posts/and-then-20261231/ 6ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from sydney-at-nineteen-20250807.md","label":"glob-loader","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from sydney-at-nineteen-20250807.md","label":"glob-loader","level":"info"}
+{"message":"[200] / 19ms","label":null,"level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 6ms","label":null,"level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 49ms","label":null,"level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 5ms","label":null,"level":"info"}
+{"message":"[200] / 17ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 7ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 7ms","label":null,"level":"info"}
+{"message":"[200] / 11ms","label":null,"level":"info"}
+{"message":"[200] /posts/ 36ms","label":null,"level":"info"}
+{"message":"[200] /posts/ 4ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 6ms","label":null,"level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 5ms","label":null,"level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 4ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from sydney-at-nineteen-20250807.md","label":"glob-loader","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from sydney-at-nineteen-20250807.md","label":"glob-loader","level":"info"}
+{"message":"[200] / 16ms","label":null,"level":"info"}
+{"message":"[200] /posts/then-let-me-thank-heaven-20260709/ 3ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 3ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from a-year-of-firsts-20261130.md","label":"glob-loader","level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 4ms","label":null,"level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 2ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 4ms","label":null,"level":"info"}
+{"message":"[200] / 4ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from a-year-of-firsts-20261130.md","label":"glob-loader","level":"info"}
+{"message":"[200] /posts/sydney-at-nineteen-20250807/ 3ms","label":null,"level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 4ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from a-year-of-firsts-20261130.md","label":"glob-loader","level":"info"}
+{"message":"Reloaded data from sydney-at-nineteen-20250807.md","label":"glob-loader","level":"info"}
+{"message":"[200] /posts/a-year-of-firsts-20261130/ 9ms","label":null,"level":"info"}
+{"message":"[200] / 6ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"Reloaded data from a-year-of-firsts-20261130.md","label":"glob-loader","level":"info"}
+{"message":"Reloaded data from sydney-at-nineteen-20250807.md","label":"glob-loader","level":"info"}
