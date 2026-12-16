@@ -6,8 +6,6 @@ tags: ["life", "travel", "journey"]
 draft: false
 ---
 
-**A Year of Firsts**
-
 On Saturday, I stood in the auditorium of a kindergarten, of all places, with a ballot in my hand. I had voted in referendums before, but this was my first chance to vote for a candidate.
 
 Walking home afterward, I realized that "first time" had become a strange kind of refrain this year. Last summer, I [left Asia for the first time](/posts/sydney-at-nineteen-20250807/). This year, the firsts just kept coming. My first time in Penang. My first time in Shanghai, Nanjing, and Hangzhou. My first time setting foot in Japan, and then my first time really exploring Tokyo. My first time in the Middle East, in Abu Dhabi and Dubai. And now, my first election.
@@ -19,7 +17,7 @@ I don't think I'll get a year quite like this again, so I wanted to write it dow
   <figcaption>Sheikh Zayed Grand Mosque, Abu Dhabi, Oct 22, 2026</figcaption>
 </figure>
 
-### Shanghai, Nanjing, Hangzhou: Friends from the Other Side of the Screen
+## Shanghai, Nanjing, Hangzhou: Friends from the Other Side of the Screen
 
 My first trip of the year took me to Shanghai in January.
 
@@ -42,7 +40,7 @@ When they showed me around, they surprised me by bringing their own friends alon
   <figcaption>Qinhuai River, Nanjing, Jan 12, 2026</figcaption>
 </figure>
 
-### Tokyo, Part One: A Very Convenient "Layover"
+## Tokyo, Part One: A Very Convenient "Layover"
 
 When it was time to go home, I had a choice. I could fly straight from Shanghai back to Taipei, or I could notice that I had quite a lot of Asia Miles sitting around and "transfer" through Tokyo instead.
 
@@ -67,7 +65,7 @@ What struck me most was the attention to detail. Even on the flights, the servic
   <figcaption>Cathay Pacific, flying home from Tokyo, Jan 15, 2026</figcaption>
 </figure>
 
-### Penang: A Holiday, Earned
+## Penang: A Holiday, Earned
 
 At the end of February, after a stretch of work in Singapore, I took a short AirAsia flight up to Penang for a few days off.
 
@@ -103,7 +101,7 @@ The upside was a bonus stop in Shanghai. Our red-eye left Penang just after midn
 
 In July, I went back to Shanghai, this time to spend my birthday there, right after writing "[Then, Let Me Thank Heaven](/posts/then-let-me-thank-heaven-20260709/)." But that's a story for another day.
 
-### Tokyo, Part Two: Alone, with a Translation App
+## Tokyo, Part Two: Alone, with a Translation App
 
 In August, I went back to explore Tokyo properly, this time on my own.
 
@@ -165,7 +163,7 @@ I also finally tried proper wagyu (Kobe beef, to be exact). It was very, very ri
 
 The trip wasn't all highlights, though. Partway through, I caught a cold, and for a day everything felt heavier than it should have: the stairs at the stations, the crowds, even the walk back to the hotel. I felt cold all day, even in September. It made the trip more tiring than I'd hoped. By the last day, thankfully, I had mostly recovered, just in time to enjoy one last slow morning before the flight home.
 
-### Abu Dhabi and Dubai: Everything Is Bigger
+## Abu Dhabi and Dubai: Everything Is Bigger
 
 In October, I went to Abu Dhabi for work. It was my first time in the Middle East, so I spent my time off seeing as much of Abu Dhabi and Dubai as I could.
 
@@ -208,7 +206,7 @@ The following day, I visited the Dubai Frame, a giant golden picture frame stand
 
 I grew up in a place where everything is close together: the MRT station, the convenience store, the next city over. Standing in a place built on a completely different scale, I felt for the first time, in a very physical way, just how big the world actually is and how little of it I've seen.
 
-### The First Ballot
+## The First Ballot
 
 And that brings me back to Saturday, November 28, and the nine-in-one local elections.
 
@@ -216,7 +214,7 @@ After a year of airports and passport stamps, it's a little funny that I felt so
 
 The more I saw of the world this year, the more I appreciated where I came from. No matter how far I flew, I always landed back in Taiwan, greeted by the familiar heat and noise. On Saturday afternoon, I traveled from Taipei back to my hometown to vote. There was no crowd and barely a line, just a quiet auditorium and a few neighbors coming and going. It reminded me that this is home and that I now have a say in what happens here.
 
-### And Next Year?
+## And Next Year?
 
 Looking back, very few of these firsts were things I did entirely on my own. A friend who introduced me to more friends. A classmate who "happened" to be in Tokyo. A stranger in Penang who found someone to drive Nelson to an ATM. A team at work that gave me the chance to go somewhere I'd never been.
 

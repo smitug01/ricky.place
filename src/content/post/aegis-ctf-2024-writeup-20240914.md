@@ -6,11 +6,11 @@ tags: ["aegis", "ctf", "writeup"]
 draft: false
 ---
 
-### WEB - 1. JSFBOX
+## WEB - 1. JSFBOX
 
 We're given a web page and its source code. The page accepts only symbols as input. The goal is to make the server reveal the flag.
 
-#### Challenge
+### Challenge
 
 ```
 const express = require('express');
@@ -81,7 +81,7 @@ function validateString(input) {
 
 ```
 
-#### Solution
+### Solution
 
 The server calls `eval()` twice, first on our input and then on the string returned by the first `eval()` call. That means the input only needs to evaluate to the string `res.send(fa)`. The second `eval()` then runs it and sends us the flag.
 
@@ -101,7 +101,7 @@ Since the input can contain only symbols, my first thought was JSFuck. The stock
 ")" // )
 ```
 
-### MISC - 1. Eazy Jail
+## MISC - 1. Eazy Jail
 
 This challenge has two stages, one in Python and one in JavaScript.
 
@@ -109,7 +109,7 @@ In Stage 1, the input is evaluated as `int(input)`, and we have to produce `2` u
 
 In Stage 2, the same input must make `Number(input)` equal `1024` and `safeEval(input)` equal `532`.
 
-#### Challenge
+### Challenge
 
 ```
 import os
@@ -260,7 +260,7 @@ function displayError() {
 }
 ```
 
-#### Solution
+### Solution
 
 Stage 1: `2`, `"2"`, `b"2"`, `f"{2}"`, `"""2"""`, `f"""2"""`, `f"""{2}"""`, `f"{f"{2}"}"`. The last example reuses the same quotation marks inside an f-string, a feature that requires Python 3.12 or later.
 

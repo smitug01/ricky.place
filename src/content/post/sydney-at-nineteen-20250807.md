@@ -6,8 +6,6 @@ tags: ["life", "travel", "journey"]
 draft: false
 ---
 
-**Nineteen, and Out of Asia for the First Time**
-
 I've been back in Taiwan for a week now, and I'm still a little jet-lagged in spirit. Last month, at nineteen, I left Asia for the first time.
 
 It wasn't a grand plan. My friend Nelson and I wanted to go somewhere far away, but we didn't have much money. It turned out we could fly to Sydney on budget airlines if we were willing to take the long way around. So we took the long way around.
@@ -17,7 +15,7 @@ It wasn't a grand plan. My friend Nelson and I wanted to go somewhere far away, 
   <figcaption>Sydney Opera House, Jul 25, 2025</figcaption>
 </figure>
 
-### Crossing a Border Every Morning
+## Crossing a Border Every Morning
 
 The trip started in Southeast Asia. We flew from Taipei to Singapore, but Singapore is not a cheap place to sleep. So, to save money, we stayed across the border in Johor Bahru, Malaysia, and crossed into Singapore every single day to explore.
 
@@ -59,7 +57,7 @@ Then we crossed back into Singapore, stopped by the giant indoor waterfall at Je
   <figcaption>Jewel Changi, Jul 23, 2025</figcaption>
 </figure>
 
-### Eight Hours and Forty Minutes, Offline
+## Eight Hours and Forty Minutes, Offline
 
 The AirAsia X flight from Kuala Lumpur to Sydney took eight hours and forty minutes.
 
@@ -67,7 +65,7 @@ Budget airline seats are hard on your back. And with no Wi-Fi, there was nothing
 
 Somewhere over Australia, I looked out the window and realized that this was the farthest from home I had ever been.
 
-### Landing in Winter
+## Landing in Winter
 
 We landed in Sydney in the evening. The airport was warm and uncrowded, and for a moment everything felt easy.
 
@@ -82,7 +80,7 @@ July is the middle of winter in Sydney, and nobody had properly prepared me for 
 
 Here I was, out of Asia for the first time, and my first stop was a Chinese supermarket. It felt like a small joke the universe was playing on us.
 
-### Mandarin at Starbucks
+## Mandarin at Starbucks
 
 That joke continued.
 
@@ -90,7 +88,7 @@ One day, I walked up to the counter at a Starbucks, and before I could switch ge
 
 I had flown all the way to the other side of the equator, and I could still order coffee in my own language. The world felt very big and very small at the same time.
 
-### The Harbour, and a Bucket of KFC
+## The Harbour, and a Bucket of KFC
 
 On our first full day in Sydney, we headed straight for Circular Quay. As the sun went down, the Sydney Opera House and the Harbour Bridge turned grey-blue. It was like stepping into a postcard.
 
@@ -142,7 +140,7 @@ And yes, we flew all the way across the equator and ended up eating KFC just aro
   <figcaption>Fine dining, Jul 2025</figcaption>
 </figure>
 
-### The Blue Mountains
+## The Blue Mountains
 
 On our last full day, we left the city for Blue Mountains National Park.
 
@@ -153,7 +151,7 @@ At Echo Point, the land just drops away into a valley of eucalyptus forest that 
   <figcaption>Blue Mountains National Park, Jul 29, 2025</figcaption>
 </figure>
 
-### A New Departure
+## A New Departure
 
 On July 30, we flew Scoot from Sydney back to Singapore and then flew home to Taipei.
 

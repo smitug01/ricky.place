@@ -6,8 +6,6 @@ tags: ["life", "reflection", "journey"]
 draft: false
 ---
 
-**Then, Let Me Thank Heaven: On the Threshold of Twenty**
-
 "There are too many people to thank. Since I can't thank them one by one, let me thank Heaven."  
 — Adapted from Chen Chih-fan's essay *Thanking Heaven* (and something I once said myself)
 
@@ -20,7 +18,7 @@ If I listed everyone I wanted to thank, the list would read like an honor roll. 
   <figcaption>Business trip to Hong Kong, Sep 13, 2025</figcaption>
 </figure>
 
-### Old Computers: Where Ideas (and Cash) Came From
+## Old Computers: Where Ideas (and Cash) Came From
 
 It all started with a few old computers nobody at home wanted anymore, plus a couple of mini NUC PCs. In junior high, I dug them out and installed Linux and Proxmox. A friend and I set up our first Pterodactyl server together. Then we started selling Minecraft server hosting.
 
@@ -51,7 +49,7 @@ The following summer, all that tinkering paid off. I won first place in indoor w
 
 Without those old computers, I wouldn't be who I am today. I can trace every path I've taken since then back to that blinking cursor on the screen.
 
-### Chasing Prize Money: A Restless Youth
+## Chasing Prize Money: A Restless Youth
 
 I'll be honest. In my first year of high school, I was an untamed little monkey who did a lot of reckless things. But in all that chaos, I made some close friends who were just as wild as I was. I'm still in touch with many of my classmates today. I'll leave their names out of this, but those friendships meant the world to me growing up. Some stories need to be written down so they aren't forgotten.
 
@@ -68,7 +66,7 @@ In 2023, under the team name "We Want to Go to the Finals" (which really was our
   <figcaption>Certificates from the Ministry of Education, Oct 2023</figcaption>
 </figure>
 
-### An Easter Egg and a Budding Company
+## An Easter Egg and a Budding Company
 
 I competed in the Cybersecurity Skills Golden Shield Award twice.
 
@@ -97,7 +95,7 @@ It was also during this time that the small studio I'd dreamed up in junior high
   <figcaption>Company registration information, Aug 2024</figcaption>
 </figure>
 
-### Mentors and a Change of School
+## Mentors and a Change of School
 
 Around the time of the Golden Shield competition, I met a veteran of the cybersecurity community who would become one of the most important mentors in my life.
 
@@ -116,7 +114,7 @@ From there, everything seemed to move in fast-forward. I graduated from Da'an Vo
 
 My career moved from networking toward cybersecurity, too. In March 2026, I moved from my internship into a part-time role as a security engineer.
 
-### The Responsibilities of Twenty
+## The Responsibilities of Twenty
 
 And that brings me here, to the threshold of twenty.
 
