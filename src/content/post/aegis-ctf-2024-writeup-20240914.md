@@ -1,16 +1,16 @@
 ---
 title: "Aegis CTF 2024 Writeup"
-description: "Writeups for two Aegis CTF 2024 challenges: JSFBOX, a symbols-only JavaScript eval escape, and Eazy Jail, a two-stage Python and JavaScript jail."
+description: "How I solved two Aegis CTF 2024 challenges, JSFBOX and Eazy Jail, with JavaScript and Python."
 publishDate: "14 Sep 2024"
 tags: ["aegis", "ctf", "writeup"]
 draft: false
 ---
 
-### WEB - 1. JSFBOX
+## WEB - 1. JSFBOX
 
-The challenge provides a web page that only accepts symbols as input, along with its source code. The goal is to make the server reveal the flag.
+We're given a web page and its source code. The page accepts only symbols as input. The goal is to make the server reveal the flag.
 
-#### Challenge
+### Challenge
 
 ```
 const express = require('express');
@@ -81,11 +81,11 @@ function validateString(input) {
 
 ```
 
-#### Solution
+### Solution
 
-The server runs `eval()` twice: once on our input, and again on the string that the first `eval()` returns. That means the input only needs to evaluate to the string `res.send(fa)`. The second `eval()` then runs it and sends us the flag.
+The server calls `eval()` twice, first on our input and then on the string returned by the first `eval()` call. That means the input only needs to evaluate to the string `res.send(fa)`. The second `eval()` then runs it and sends us the flag.
 
-Since the input may contain only symbols, JSFuck comes to mind first. The stock JSFuck generator uses more distinct symbols than the limits allow, though, so I had to adapt its output and take advantage of the fairly loose regex (it only rejects word characters and `=`).
+Since the input can contain only symbols, my first thought was JSFuck. The stock JSFuck generator uses more distinct symbols than the challenge allows, though, so I had to adapt its output and take advantage of the fairly loose regex (it rejects only word characters and `=`).
 
 ```
 (!![]+[])[+!+[]] + // r
@@ -101,15 +101,15 @@ Since the input may contain only symbols, JSFuck comes to mind first. The stock 
 ")" // )
 ```
 
-### MISC - 1. Eazy Jail
+## MISC - 1. Eazy Jail
 
-The challenge has two stages: one in Python and one in JavaScript.
+This challenge has two stages, one in Python and one in JavaScript.
 
-In Stage 1, the input is evaluated as `int(input)`, and we have to produce `2` using inputs of length 1, 3, 4, 6, 7, 8, 10, and 11.
+In Stage 1, the input is evaluated as `int(input)`, and we have to produce `2` using inputs that are 1, 3, 4, 6, 7, 8, 10, and 11 characters long.
 
 In Stage 2, the same input must make `Number(input)` equal `1024` and `safeEval(input)` equal `532`.
 
-#### Challenge
+### Challenge
 
 ```
 import os
@@ -260,8 +260,8 @@ function displayError() {
 }
 ```
 
-#### Solution
+### Solution
 
-Stage 1: `2`, `"2"`, `b"2"`, `f"{2}"`, `"""2"""`, `f"""2"""`, `f"""{2}"""`, `f"{f"{2}"}"`. The last one reuses the same quotes inside an f-string, which needs Python 3.12 or later.
+Stage 1: `2`, `"2"`, `b"2"`, `f"{2}"`, `"""2"""`, `f"""2"""`, `f"""{2}"""`, `f"{f"{2}"}"`. The last example reuses the same quotation marks inside an f-string, a feature that requires Python 3.12 or later.
 
-Stage 2: Use `01024`. `Number()` parses strings as decimal and ignores the leading zero, so it returns `1024`. `safeEval()` passes the input to `new Function()`, which runs in non-strict mode, where a leading zero makes a legacy octal literal. Octal `1024` is `532` in decimal, so both checks pass.
+Stage 2: Use `01024`. `Number()` parses strings as decimal and ignores the leading zero, so it returns `1024`. `safeEval()` passes the input to `new Function()`, which runs in non-strict mode. In that mode, the leading zero makes this a legacy octal literal. Octal `1024` is `532` in decimal, so both checks pass.

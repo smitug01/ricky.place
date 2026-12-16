@@ -1,4 +1,6 @@
 ---
+import { Image } from "astro:assets";
+import profile from "../../../public/images/profile.jpg";
 import { menuLinks } from "@/site-config";
 import Search from "../Search.astro";
 import ThemeToggle from "../ThemeToggle.astro";
@@ -13,8 +15,11 @@ const url = new URL(Astro.request.url);
 			class="inline-flex items-center sm:relative sm:inline-block"
 			href="/"
 		>
-			<img
-				src="/images/profile.jpg"
+			<Image
+				src={profile}
+				width={128}
+				format="webp"
+				loading="eager"
 				alt="Profile Photo"
 				class="me-3 h-10 w-10 object-cover rounded-lg sm:absolute sm:start-[-4.5rem] sm:me-0 sm:h-16 sm:w-16"
 			/>
@@ -42,6 +47,7 @@ const url = new URL(Astro.request.url);
 			aria-label="Main Menu (Print)"
 			class="hidden text-accent pt-1 sm:mt-1 sm:ps-[1rem] print:block text-sm bg-bgColor/[.85]"
 			id="navigation-menu-print"
+			lang="zh-TW"
 		>
 			「趁我們還年輕，去熱愛生命和相信奇蹟。」—— 蘇乙笙，《喜歡你的日子像海》
 		</nav>	
