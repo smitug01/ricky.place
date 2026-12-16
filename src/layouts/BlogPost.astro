@@ -5,6 +5,7 @@ import { render } from "astro:content";
 import Masthead from "@/components/blog/Masthead.astro";
 import TOC from "@/components/blog/TOC.astro";
 import WebMentions from "@/components/blog/webmentions/index.astro";
+import { generateToc } from "@/utils/generateToc";
 
 import BaseLayout from "./Base.astro";
 
@@ -21,15 +22,36 @@ const slug = id.replace(/\.mdx?$/, "");
 const socialImage = ogImage ?? `/og-image/${slug}.png`;
 const articleDate = updatedDate?.toISOString() ?? publishDate.toISOString();
 const { headings } = await render(post);
+const toc = generateToc(headings);
 ---
 
 <BaseLayout meta={{ articleDate, description, ogImage: socialImage, title }}>
 	<div class="gap-x-10 lg:flex lg:items-start">
-		{!!headings.length && <TOC headings={headings} />}
+		{
+			!!toc.length && (
+				<aside class="sticky top-20 order-2 -me-32 hidden shrink-0 basis-64 lg:block">
+					<h2 class="font-semibold text-accent-2">Table of Contents</h2>
+					<TOC items={toc} />
+				</aside>
+			)
+		}
 		<article class="min-w-0 flex-grow break-words" data-pagefind-body>
 			<div id="blog-hero"><Masthead content={post} /></div>
+			{
+				!!toc.length && (
+					<details
+						class="mt-6 border-y border-dashed border-textColor/25 lg:hidden print:hidden"
+						data-pagefind-ignore
+					>
+						<summary class="cursor-pointer py-3 font-semibold text-accent-2 marker:text-accent">
+							Table of Contents
+						</summary>
+						<TOC items={toc} />
+					</details>
+				)
+			}
 			<div
-				class="prose prose-sm prose-cactus mt-12 max-w-none prose-headings:font-semibold prose-headings:text-accent-2 prose-headings:before:absolute prose-headings:before:-ms-4 prose-headings:before:text-accent sm:prose-headings:before:content-['#'] sm:prose-th:before:content-none"
+				class="prose prose-sm prose-cactus mt-12 max-w-none prose-headings:scroll-mt-4 prose-headings:font-semibold prose-headings:text-accent-2 prose-headings:before:absolute prose-headings:before:-ms-4 prose-headings:before:text-accent sm:prose-headings:before:content-['#'] sm:prose-th:before:content-none"
 			>
 				<slot />
 				<WebMentions />
