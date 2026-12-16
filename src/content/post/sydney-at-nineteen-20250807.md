@@ -1,6 +1,6 @@
 ---
 title: "Nineteen, and Out of Asia for the First Time"
-description: "A daily border crossing to save money, eight offline hours on a budget airline, and a freezing Sydney winter: my first trip outside Asia."
+description: "On my first trip outside Asia, I crossed a border every day to save money, spent nearly nine hours offline, and landed in the middle of Sydney's winter."
 publishDate: "07 Aug 2025"
 tags: ["life", "travel", "journey"]
 draft: false
@@ -10,7 +10,7 @@ draft: false
 
 I've been back in Taiwan for a week now, and I'm still a little jet-lagged in spirit. Last month, at nineteen, I left Asia for the first time.
 
-It wasn't a grand plan. My friend Nelson and I wanted to go somewhere far, we didn't have much money, and Sydney happened to be reachable on budget airlines if we were willing to take the long way around. So we took the long way around.
+It wasn't a grand plan. My friend Nelson and I wanted to go somewhere far away, but we didn't have much money. It turned out we could fly to Sydney on budget airlines if we were willing to take the long way around. So we took the long way around.
 
 <figure>
   <img src="/images/sydney-2025-opera-house-dusk.jpg" alt="Sydney Opera House across the harbour at dusk">
@@ -19,7 +19,7 @@ It wasn't a grand plan. My friend Nelson and I wanted to go somewhere far, we di
 
 ### Crossing a Border Every Morning
 
-The trip started in Southeast Asia. We flew from Taipei to Singapore, but Singapore is not a cheap place to sleep. So, to save money, we stayed across the border in Johor Bahru and crossed into Singapore every single day to explore.
+The trip started in Southeast Asia. We flew from Taipei to Singapore, but Singapore is not a cheap place to sleep. So, to save money, we stayed across the border in Johor Bahru, Malaysia, and crossed into Singapore every single day to explore.
 
 Every morning, we joined the crowds of people commuting across the causeway, got our passports stamped, and spent the day in Singapore. Every night, we did it all again in reverse. Looking back, it was a slightly ridiculous amount of immigration paperwork for a holiday, but it was cheap, and when you're nineteen, cheap is the point.
 
@@ -45,7 +45,7 @@ On our first full night, we went to the Night Safari in Singapore, wandering dar
   <figcaption>Marina Bay, Jul 22, 2025</figcaption>
 </figure>
 
-On our last day, before crossing the border one final time, we spent the afternoon at a cat café in Johor Bahru, which turned out to be the most relaxing hour of the whole Southeast Asia leg.
+On our last afternoon in Johor Bahru, we spent an hour at a cat café. It turned out to be the most relaxing hour of our time in Southeast Asia.
 
 <figure>
   <img src="/images/sydney-2025-cat-cafe.jpg" alt="A grey and white cat lying on artificial grass at a cat café">
@@ -63,13 +63,13 @@ Then we crossed back into Singapore, stopped by the giant indoor waterfall at Je
 
 The AirAsia X flight from Kuala Lumpur to Sydney took eight hours and forty minutes.
 
-Budget airline seats are very hard on your back, and there was no Wi-Fi, so there was nothing to scroll and nobody to message. To pass the time, I started watching *Mayday*, the documentary series about air disasters, which is maybe not the best choice when you're sitting in an airplane. Even after I finished, I still couldn't fall asleep. So for the rest of the flight, I just sat there, staring into space, completely cut off from the world.
+Budget airline seats are hard on your back. And with no Wi-Fi, there was nothing to scroll through and no way to message anyone. To pass the time, I started watching *Mayday*, the documentary series about air disasters, which is maybe not the best choice when you're sitting in an airplane. When I was done watching, I still couldn't fall asleep. So for the rest of the flight, I just sat there, staring into space, completely cut off from the world.
 
 Somewhere over Australia, I looked out the window and realized that this was the farthest from home I had ever been.
 
 ### Landing in Winter
 
-We landed in Sydney in the evening. The airport was warm, it wasn't very crowded, and for a moment everything felt easy.
+We landed in Sydney in the evening. The airport was warm and uncrowded, and for a moment everything felt easy.
 
 <figure>
   <img src="/images/sydney-2025-arrival.jpg" alt="Holding a Taiwanese passport in front of a SYD sign at the airport">
@@ -78,28 +78,28 @@ We landed in Sydney in the evening. The airport was warm, it wasn't very crowded
 
 Then we took the train to Mascot, where we were staying, and stepped out of the station.
 
-July in Sydney is winter, and nobody had properly prepared me for what that meant. The cold hit the moment we came up to street level. We dragged our luggage through the dark the rest of the way on foot, shivering, toward our first stop, which was not the Airbnb itself. We had known from the start that the key wasn't waiting at the door. Of all places, we had to pick it up from a Chinese supermarket nearby.
+July is the middle of winter in Sydney, and nobody had properly prepared me for what that meant. The cold hit the moment we came up to street level. We shivered as we dragged our luggage through the dark. Before we could get into our Airbnb, we had to pick up the key at a nearby Chinese supermarket, of all places.
 
-Out of Asia for the first time, and the very first thing I had to do was walk into a Chinese supermarket. It felt like a small joke the universe was playing on us.
+Here I was, out of Asia for the first time, and my first stop was a Chinese supermarket. It felt like a small joke the universe was playing on us.
 
 ### Mandarin at Starbucks
 
 That joke continued.
 
-One day, I walked up to the counter at a Starbucks, and before I could switch gears, Mandarin just slipped out. My English isn't that bad, I promise. It was pure reflex. And somehow, it worked: the barista answered me in Mandarin. They were most likely an international student from China.
+One day, I walked up to the counter at a Starbucks, and before I could switch gears, Mandarin just slipped out. My English isn't that bad, I promise. It was pure reflex. And somehow, it worked. The barista answered me in Mandarin. They were most likely an international student from China.
 
 I had flown all the way to the other side of the equator, and I could still order coffee in my own language. The world felt very big and very small at the same time.
 
 ### The Harbour, and a Bucket of KFC
 
-Our first full day went straight to the postcard: Circular Quay, the Sydney Opera House, and the Harbour Bridge, all turning grey-blue as the sun went down.
+On our first full day in Sydney, we headed straight for Circular Quay. As the sun went down, the Sydney Opera House and the Harbour Bridge turned grey-blue. It was like stepping into a postcard.
 
 <figure>
   <img src="/images/sydney-2025-harbour-bridge.jpg" alt="Sydney Harbour Bridge at dusk">
   <figcaption>Sydney Harbour Bridge, Jul 25, 2025</figcaption>
 </figure>
 
-As it got dark, we took the ferry out to Manly. By the time we got there, the beach was just a strip of pale sand and the sound of waves in the dark, and the wind off the water was cold enough to make us question every decision that had led us there. Then we rode the ferry back, watching the Bridge and the Opera House light up as we came into the harbour.
+As it got dark, we took the ferry out to Manly. By the time we got there, the beach was just a strip of pale sand and the sound of waves in the dark, and the wind off the water was cold enough to make us question every decision that had led us there. Then we rode the ferry back, watching the bridge and the Opera House light up as we came into the harbour.
 
 <figure>
   <img src="/images/sydney-2025-manly-night.jpg" alt="Manly Beach at night under a deep blue sky">
@@ -111,7 +111,7 @@ As it got dark, we took the ferry out to Manly. By the time we got there, the be
   <figcaption>The ferry back from Manly, Jul 25, 2025</figcaption>
 </figure>
 
-If I had to pick one favorite moment from the whole trip, it came right after: sitting underneath the Opera House with a drink and a bowl of edamame, the harbour in front of me, the Bridge off to one side, while I joined a work meeting. It's not exactly how most people picture a holiday, but I've never had a meeting with a better view.
+My favorite moment of the whole trip came right after we got back. I sat under the Opera House with a drink and a bowl of edamame, the harbour in front of me and the bridge off to one side. Then I joined a work meeting. It's not exactly how most people picture a holiday, but I've never had a meeting with a better view.
 
 <figure>
   <img src="/images/sydney-2025-opera-bar.jpg" alt="A drink held up on the steps under the Opera House at night">
@@ -123,7 +123,7 @@ If I had to pick one favorite moment from the whole trip, it came right after: s
   <figcaption>With Nelson, Jul 25, 2025</figcaption>
 </figure>
 
-Over the next few days, we wandered the city: through the streets of the CBD, up Sydney Tower for a view of the whole harbour, and back to the water again and again. One evening we crossed to the north side of the Harbour and ended up at the giant grinning entrance of Luna Park.
+Over the next few days, we wandered through the central business district, went up Sydney Tower for a view of the whole harbour, and kept finding our way back to the water. One evening, we crossed to the north side of the harbour and ended up at the giant grinning entrance of Luna Park.
 
 <figure>
   <img src="/images/sydney-2025-tower-view.jpg" alt="View over Sydney and the harbour from Sydney Tower">
@@ -135,7 +135,7 @@ Over the next few days, we wandered the city: through the streets of the CBD, up
   <figcaption>Luna Park, Jul 27, 2025</figcaption>
 </figure>
 
-And yes, at one point we flew all the way to the other side of the equator and then went to eat KFC on the north side of the Harbour, just around the corner from Luna Park. In our defense, it was cold, it was cheap, and when you're nineteen and on a budget, that's an unbeatable combination.
+And yes, we flew all the way across the equator and ended up eating KFC just around the corner from Luna Park. In our defense, the weather was cold and the chicken was cheap. When you're nineteen and on a budget, that's an unbeatable combination.
 
 <figure>
   <img src="/images/sydney-2025-kfc.jpg" alt="A KFC bag and a drink on a table">
@@ -146,7 +146,7 @@ And yes, at one point we flew all the way to the other side of the equator and t
 
 On our last full day, we left the city for Blue Mountains National Park.
 
-At Echo Point, the land just drops away into a valley of eucalyptus forest that stretches all the way to the horizon, with the Three Sisters standing at the edge of the cliff. The mountains really do look faintly blue from a distance. After days of city streets and harbour views, standing there in the cold, clean mountain air, it finally sank in how far I was from home.
+At Echo Point, the land just drops away into a valley of eucalyptus forest that stretches all the way to the horizon, with the Three Sisters standing at the edge of the cliff. The mountains really do look faintly blue from a distance. After days of city streets and harbour views, I stood there in the cold, clean mountain air and finally felt just how far I was from home.
 
 <figure>
   <img src="/images/sydney-2025-blue-mountains.jpg" alt="Sandstone cliffs and eucalyptus forest in the Blue Mountains">
@@ -155,10 +155,10 @@ At Echo Point, the land just drops away into a valley of eucalyptus forest that 
 
 ### A New Departure
 
-We flew out of Sydney on July 30, on a Scoot flight back to Singapore, and from there home to Taipei.
+On July 30, we flew Scoot from Sydney back to Singapore and then flew home to Taipei.
 
-A few weeks before this trip, I had just submitted my leave of absence from NTUST and was getting ready to start over at NTNU, which I wrote about in "[From NTUST to NTNU](/posts/from-ntust-to-ntnu-20250705/)". So this trip came at a strange in-between moment: one chapter closed, the next not yet open.
+Just a few weeks before the trip, I'd applied for a leave of absence from NTUST. As I wrote in "[From NTUST to NTNU](/posts/from-ntust-to-ntnu-20250705/)," I was getting ready to start over at NTNU. So this trip came at a strange in-between moment, with one chapter closed and the next not yet open.
 
-Maybe that's why it feels like a new departure in more ways than one. It was the first time I went that far from home with only a friend, a budget, and a lot of patience. It was the first time I saw a different hemisphere, a different season in the middle of my summer, and a different way of living.
+Maybe that's why it feels like a new departure in more ways than one. It was the first time I'd traveled that far from home with just a friend, a tight budget, and a lot of patience. I got my first glimpse of life in the Southern Hemisphere and my first taste of winter in the middle of my summer.
 
-I don't know where I'll go next. But the very first step out of Asia was this one: cold, slightly sore, and completely worth it.
+I don't know where I'll go next. I was cold and a little sore on that first trip outside Asia, but it was completely worth it.
