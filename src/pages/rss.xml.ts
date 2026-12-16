@@ -9,6 +9,7 @@ export const GET = async () => {
 		title: siteConfig.title,
 		description: siteConfig.description,
 		site: import.meta.env.SITE,
+		customData: `<language>${siteConfig.lang}</language>`,
 		items: posts.map((post) => ({
 			title: post.data.title,
 			description: post.data.description,

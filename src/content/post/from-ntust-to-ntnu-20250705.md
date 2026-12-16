@@ -8,7 +8,7 @@ draft: false
 
 Today is a big day for me. After months of going back and forth, I finally submitted my application for a leave of absence from National Taiwan University of Science and Technology (NTUST). It feels strange. I've spent so long thinking about making a change, and now I'm actually doing it. As of today, I'm officially a student at National Taiwan Normal University (NTNU).
 
-No more joking with my classmates about the old NTUST boast, "天大地大台科大，台清交成在腳下" ("Heaven and earth are vast, but NTUST is vaster; NTU, NTHU, NCTU, and NCKU lie at our feet"). I'll definitely miss those moments.
+No more joking with my classmates about the old NTUST boast, "<span lang="zh-TW">天大地大台科大，台清交成在腳下</span>" ("Heaven and earth are vast, but NTUST is vaster; NTU, NTHU, NCTU, and NCKU lie at our feet"). I'll definitely miss those moments.
 
 ![Application for a leave of absence](/images/iShot_2025-07-06_17.54.00.png)
 
