@@ -13,7 +13,9 @@ Walking home afterward, I realized that "first time" had become a strange kind o
 I don't think I'll get a year quite like this again, so I wanted to write it down before the details start to blur.
 
 <figure>
-  <img src="/images/firsts-2026-grand-mosque-dusk.jpg" alt="Sheikh Zayed Grand Mosque glowing at dusk">
+
+![Sheikh Zayed Grand Mosque glowing at dusk](/images/firsts-2026-grand-mosque-dusk.jpg)
+
   <figcaption>Sheikh Zayed Grand Mosque, Abu Dhabi, Oct 22, 2026</figcaption>
 </figure>
 
@@ -24,19 +26,25 @@ My first trip of the year took me to Shanghai in January.
 The people I went to see were friends I had only ever known online. For years, they had been usernames, voices on calls, and messages at odd hours. Then, suddenly, they were real people standing in front of me, a little taller or shorter than I'd imagined, and yet somehow exactly as I'd known them online.
 
 <figure>
-  <img src="/images/firsts-2026-friends-shanghai.jpg" alt="Group selfie with friends at night in Shanghai">
+
+![Group selfie with friends at night in Shanghai](/images/firsts-2026-friends-shanghai.jpg)
+
   <figcaption>Finally meeting in person, Shanghai, Jan 10, 2026</figcaption>
 </figure>
 
 When they showed me around, they surprised me by bringing their own friends along, too. Strangers became friends in the space of a meal. One of them had an off-road SUV, and over the next few days we piled into it and drove between Shanghai, Nanjing, and Hangzhou. I watched the scenery roll past the window while people I'd met through a screen argued about where to eat next. Somehow, that turned into one of my favorite memories of the year.
 
 <figure>
-  <img src="/images/firsts-2026-west-lake-night.jpg" alt="West Lake in Hangzhou at night, with lights along the shore">
+
+![West Lake in Hangzhou at night, with lights along the shore](/images/firsts-2026-west-lake-night.jpg)
+
   <figcaption>West Lake, Hangzhou, Jan 9, 2026</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/firsts-2026-qinhuai-river.jpg" alt="Boat ride on the Qinhuai River in Nanjing at sunset">
+
+![Boat ride on the Qinhuai River in Nanjing at sunset](/images/firsts-2026-qinhuai-river.jpg)
+
   <figcaption>Qinhuai River, Nanjing, Jan 12, 2026</figcaption>
 </figure>
 
@@ -49,19 +57,25 @@ I chose the layover. It also just so happened that a high school classmate was "
 So on January 14, I set foot in Japan for the first time. In barely a day, we went up the Tokyo Skytree, ate Japanese food until we couldn't move, and wandered through a park in the cold winter air. It was short, but it was enough for me to understand why so many people keep going back.
 
 <figure>
-  <img src="/images/firsts-2026-skytree.jpg" alt="Tokyo Skytree lit up at night">
+
+![Tokyo Skytree lit up at night](/images/firsts-2026-skytree.jpg)
+
   <figcaption>Tokyo Skytree, Jan 14, 2026</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/firsts-2026-skytree-classmate.jpg" alt="Selfie with a high school classmate at the Skytree observation deck">
+
+![Selfie with a high school classmate at the Skytree observation deck](/images/firsts-2026-skytree-classmate.jpg)
+
   <figcaption>With a classmate who "happened" to be in Tokyo, Jan 14, 2026</figcaption>
 </figure>
 
 What struck me most was the attention to detail. Even on the flights, the service was attentive without ever feeling intrusive. I flew JAL to Japan and Cathay Pacific home, and the meals in business class on both flights were genuinely, seriously delicious. I've had my share of airplane food, but this was the first time I caught myself wishing the flight were longer. On the JAL flight from Shanghai, I also got to try a reverse-herringbone seat for the first time. It angled toward the window, giving me a little corner all to myself. I'd flown business before, but never this comfortably.
 
 <figure>
-  <img src="/images/firsts-2026-cathay-meal.jpg" alt="Japanese-style business class meal tray on a Cathay Pacific flight">
+
+![Japanese-style business class meal tray on a Cathay Pacific flight](/images/firsts-2026-cathay-meal.jpg)
+
   <figcaption>Cathay Pacific, flying home from Tokyo, Jan 15, 2026</figcaption>
 </figure>
 
@@ -72,12 +86,16 @@ At the end of February, after a stretch of work in Singapore, I took a short Air
 We went up Penang Hill and looked out over the whole island, and one night we wandered through Kek Lok Si, where the temple was strung with what felt like thousands of red lanterns.
 
 <figure>
-  <img src="/images/firsts-2026-penang-hill.jpg" alt="View over George Town and the sea from Penang Hill">
+
+![View over George Town and the sea from Penang Hill](/images/firsts-2026-penang-hill.jpg)
+
   <figcaption>Penang Hill, Feb 2026</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/firsts-2026-kek-lok-si.jpg" alt="Red lanterns at Kek Lok Si temple at dusk">
+
+![Red lanterns at Kek Lok Si temple at dusk](/images/firsts-2026-kek-lok-si.jpg)
+
   <figcaption>Kek Lok Si, Feb 2026</figcaption>
 </figure>
 
@@ -86,7 +104,9 @@ The best moment came at the beach, where I ended up flying through the sky above
 Of course, it wouldn't be one of my trips without a mishap. We hadn't brought any cash. Before we could even start to panic, a local found someone to drive my friend Nelson (yes, the same Nelson I went to Sydney with) to an ATM. To this day, I have no idea who the driver was. Kindness from strangers is the kind of thing you can't plan for, and it's often what you remember the longest.
 
 <figure>
-  <img src="/images/firsts-2026-penang-beach.jpg" alt="Selfie on the beach at sunset under an umbrella">
+
+![Selfie on the beach at sunset under an umbrella](/images/firsts-2026-penang-beach.jpg)
+
   <figcaption>Sunset on the beach, Penang, Feb 2026</figcaption>
 </figure>
 
@@ -95,7 +115,9 @@ Getting home was its own adventure. We'd left it far too late to book, so every 
 The upside was a bonus stop in Shanghai. Our red-eye left Penang just after midnight and landed before dawn, and we had one short night there before the flight home. So on the last morning, Nelson and I decided to speedrun it. With the sky still dark, we called a DiDi and went straight for a breakfast of *xiaolongbao*, steamed soup dumplings fresh out of the bamboo basket. Then we went to see the Oriental Pearl Tower and rushed back to the airport for our flight home to Taiwan.
 
 <figure>
-  <img src="/images/firsts-2026-shanghai-bund-morning.jpg" alt="The Bund in Shanghai in the grey early morning">
+
+![The Bund in Shanghai in the grey early morning](/images/firsts-2026-shanghai-bund-morning.jpg)
+
   <figcaption>The Bund at dawn, Mar 2, 2026</figcaption>
 </figure>
 
@@ -110,7 +132,9 @@ I even ended up at Disney, by myself, almost by accident. A friend had asked me 
 My friend was right. That night, I stood in the crowd and watched a long, beautiful fireworks show, all on my own, and it was worth every yen.
 
 <figure>
-  <img src="/images/firsts-2026-disney-drones.jpg" alt="Drones spelling out Reach for the Stars above Cinderella Castle at night">
+
+![Drones spelling out Reach for the Stars above Cinderella Castle at night](/images/firsts-2026-disney-drones.jpg)
+
   <figcaption>Tokyo Disneyland, Aug 20, 2026</figcaption>
 </figure>
 
@@ -119,24 +143,32 @@ This was also the trip where I really had to work to be understood. My first vis
 I didn't really have a plan. Each day, I booked a room for that night and went wherever the trains happened to take me. When I checked the location tags on my photos afterward, I was honestly a little surprised by how much ground I'd covered in just three days. I zigzagged all over Tokyo. I visited an aquarium in Shinagawa that puts on a dolphin show, watched the lanterns come on at Sensō-ji in Asakusa at dusk, and got to see Van Gogh's *Sunflowers* at a museum in Shinjuku. I even made it to the famous crossing in Shibuya and somehow squeezed in Disney, too.
 
 <figure>
-  <img src="/images/firsts-2026-sensoji-dusk.jpg" alt="Hōzōmon gate at Sensō-ji, lit up at dusk">
+
+![Hōzōmon gate at Sensō-ji, lit up at dusk](/images/firsts-2026-sensoji-dusk.jpg)
+
   <figcaption>Sensō-ji, Asakusa, Aug 20, 2026</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/firsts-2026-sompo-sunflowers.jpg" alt="Van Gogh's Sunflowers hanging alone on a gallery wall">
+
+![Van Gogh's Sunflowers hanging alone on a gallery wall](/images/firsts-2026-sompo-sunflowers.jpg)
+
   <figcaption>Van Gogh's Sunflowers, Sompo Museum of Art, Aug 21, 2026</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/firsts-2026-shibuya-crossing.jpg" alt="Crowds on the Shibuya scramble crossing, seen from above">
+
+![Crowds on the Shibuya scramble crossing, seen from above](/images/firsts-2026-shibuya-crossing.jpg)
+
   <figcaption>Shibuya Crossing, Aug 21, 2026</figcaption>
 </figure>
 
 But one small luxury deserves a mention: the airport hotel at Haneda had an open-air bath where you could soak in hot water and look straight up at the sky. After a full day of walking, it felt like the best reward in the world.
 
 <figure>
-  <img src="/images/firsts-2026-haneda-sunset.jpg" alt="Sunset over Haneda Airport from the hotel">
+
+![Sunset over Haneda Airport from the hotel](/images/firsts-2026-haneda-sunset.jpg)
+
   <figcaption>Sunset over Haneda, Aug 21, 2026</figcaption>
 </figure>
 
@@ -145,19 +177,25 @@ I went back again in September, after spending most of a day on a layover in Hon
 This time, I based myself around Asakusa. I took a rickshaw ride through the old streets. The runner somehow kept chatting the whole way without ever running out of breath, switching between Mandarin and English mid-sentence. I found that delightful. I went up to Shibuya Sky and watched the city spread out below me in every direction, then wandered over to Shinjuku. On my last morning, I walked through Asakusa one more time before heading to Ueno and, finally, out to Narita.
 
 <figure>
-  <img src="/images/firsts-2026-rickshaw.jpg" alt="Selfie with the rickshaw runner in Asakusa">
+
+![Selfie with the rickshaw runner in Asakusa](/images/firsts-2026-rickshaw.jpg)
+
   <figcaption>Rickshaw ride, Asakusa, Sep 2026</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/firsts-2026-shibuya-sky.jpg" alt="Standing in the glass corner of Shibuya Sky above Tokyo">
+
+![Standing in the glass corner of Shibuya Sky above Tokyo](/images/firsts-2026-shibuya-sky.jpg)
+
   <figcaption>Shibuya Sky, Sep 12, 2026</figcaption>
 </figure>
 
 I also finally tried proper wagyu (Kobe beef, to be exact). It was very, very rich. So rich that I think next time I'll order a lot less of it. The side dishes, though, were fantastic. I'd go back just for those.
 
 <figure>
-  <img src="/images/firsts-2026-kobe-beef.jpg" alt="Slices of seared Kobe beef on a plate">
+
+![Slices of seared Kobe beef on a plate](/images/firsts-2026-kobe-beef.jpg)
+
   <figcaption>Kobe beef, Tokyo, Sep 2026</figcaption>
 </figure>
 
@@ -174,31 +212,41 @@ The second thing that hit me was the cost. Everything was expensive. Very, very 
 In Abu Dhabi, I spent an afternoon on Saadiyat Island at the Louvre Abu Dhabi, where a giant latticed dome floats over the galleries and lets the sunlight through in tiny scattered points, like light falling through leaves.
 
 <figure>
-  <img src="/images/firsts-2026-louvre-dome.jpg" alt="Sunlight falling through the latticed dome of the Louvre Abu Dhabi">
+
+![Sunlight falling through the latticed dome of the Louvre Abu Dhabi](/images/firsts-2026-louvre-dome.jpg)
+
   <figcaption>Under the dome, Louvre Abu Dhabi, Oct 22, 2026</figcaption>
 </figure>
 
 Then, as the sun went down, I went to the Sheikh Zayed Grand Mosque. The white marble, the domes, the endless courtyard: I had seen photos, but none of them prepared me for its size. As evening fell and the lights came on, the whole building seemed to glow.
 
 <figure>
-  <img src="/images/firsts-2026-grand-mosque-night.jpg" alt="Sheikh Zayed Grand Mosque lit up at blue hour, reflected in the courtyard">
+
+![Sheikh Zayed Grand Mosque lit up at blue hour, reflected in the courtyard](/images/firsts-2026-grand-mosque-night.jpg)
+
   <figcaption>Sheikh Zayed Grand Mosque after dark, Oct 22, 2026</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/firsts-2026-grand-mosque-chandelier.jpg" alt="The main prayer hall of the Grand Mosque with its huge chandelier">
+
+![The main prayer hall of the Grand Mosque with its huge chandelier](/images/firsts-2026-grand-mosque-chandelier.jpg)
+
   <figcaption>The main prayer hall, Oct 22, 2026</figcaption>
 </figure>
 
 The next day, we took a taxi all the way up the highway to Dubai. Downtown, the Burj Khalifa rises so high that you have to tilt your head all the way back just to see the top. That night, I went up to At the Top SKY, near the top of the tower, and looked down at a city that seemed to glitter all the way to the horizon. I even sent a few postcards home from up there, mostly to complain about how expensive everything was.
 
 <figure>
-  <img src="/images/firsts-2026-burj-khalifa-sign.jpg" alt="Burj Khalifa street sign with skyscrapers behind it">
+
+![Burj Khalifa street sign with skyscrapers behind it](/images/firsts-2026-burj-khalifa-sign.jpg)
+
   <figcaption>Downtown Dubai, Oct 23, 2026</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/firsts-2026-burj-khalifa-top.jpg" alt="Dubai at night, seen from the top of the Burj Khalifa">
+
+![Dubai at night, seen from the top of the Burj Khalifa](/images/firsts-2026-burj-khalifa-top.jpg)
+
   <figcaption>Looking down from the Burj Khalifa, Oct 23, 2026</figcaption>
 </figure>
 

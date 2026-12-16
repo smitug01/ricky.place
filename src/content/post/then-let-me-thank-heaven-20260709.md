@@ -14,7 +14,9 @@ I'm finally about to turn twenty! Looking back, I realize the road here has been
 If I listed everyone I wanted to thank, the list would read like an honor roll. Still, I want to try, even though I know I'll never finish.
 
 <figure>
-  <img src="/images/3b1e4c8aaeee45cd8611f4967f2414aa.jpeg" alt="Business trip to Hong Kong">
+
+![Business trip to Hong Kong](/images/3b1e4c8aaeee45cd8611f4967f2414aa.jpeg)
+
   <figcaption>Business trip to Hong Kong, Sep 13, 2025</figcaption>
 </figure>
 
@@ -23,7 +25,9 @@ If I listed everyone I wanted to thank, the list would read like an honor roll. 
 It all started with a few old computers nobody at home wanted anymore, plus a couple of mini NUC PCs. In junior high, I dug them out and installed Linux and Proxmox. A friend and I set up our first Pterodactyl server together. Then we started selling Minecraft server hosting.
 
 <figure>
-  <img src="/images/iShot_2026-07-05_03.42.22.png" alt="My first NUC PC, an MSI Cubi-239TW">
+
+![My first NUC PC, an MSI Cubi-239TW](/images/iShot_2026-07-05_03.42.22.png)
+
   <figcaption>My first NUC PC: MSI Cubi-239TW, Feb 24, 2018</figcaption>
 </figure>
 
@@ -32,18 +36,24 @@ That was probably the first time I realized I could make real money with a machi
 Over the next couple of years, I spent that money on one secondhand enterprise server after another, and the whole thing slowly began to take shape.
 
 <figure>
-  <img src="/images/IMG_1491.jpeg" alt="HP ProLiant DL360 Gen7 and Gen8 servers">
+
+![HP ProLiant DL360 Gen7 and Gen8 servers](/images/IMG_1491.jpeg)
+
   <figcaption>HP ProLiant DL360 Gen7 & Gen8, bought on Taobao, Apr 11, 2020</figcaption>
 </figure>
 
 The following summer, all that tinkering paid off. I won first place in indoor wiring at the junior high vocational skills competition, which got me into Da'an Vocational High School through skills-based admission. That same year, I was also named an Outstanding Student in Vocational Education.
 
 <figure>
-  <img src="/images/iShot_2026-07-05_21.31.58.png" alt="Vocational skills competition award">
+
+![Vocational skills competition award](/images/iShot_2026-07-05_21.31.58.png)
+
 </figure>
 
 <figure>
-  <img src="/images/iShot_2026-07-05_03.50.06.png" alt="Award certificates from the Ministry of Education and the Taipei City Department of Education">
+
+![Award certificates from the Ministry of Education and the Taipei City Department of Education](/images/iShot_2026-07-05_03.50.06.png)
+
   <figcaption>Certificates from the Ministry of Education and the Taipei City Department of Education, May 2021</figcaption>
 </figure>
 
@@ -62,7 +72,9 @@ Of course, there were plenty of mishaps along the way. In the preliminaries, the
 In 2023, under the team name "We Want to Go to the Finals" (which really was our only wish), we took third place in the national finals. After so many attempts and so many early exits, it was a result none of us saw coming. More than the trophy, I remember the people who argued with me, laughed with me, and dug through the trash with me along the way.
 
 <figure>
-  <img src="/images/iShot_2026-07-05_03.55.24.png" alt="Smart Iron Man Creativity Competition certificates">
+
+![Smart Iron Man Creativity Competition certificates](/images/iShot_2026-07-05_03.55.24.png)
+
   <figcaption>Certificates from the Ministry of Education, Oct 2023</figcaption>
 </figure>
 
@@ -77,21 +89,27 @@ The second time, I teamed up with two friends from other schools. That year, the
 The organizers did a great job running the semifinal. Golden Shield usually serves McDonald's, but I stubbornly checked the box for the vegetarian meal. In the end, I spent the whole day buried in challenges and never finished my meal. We stumbled our way into the Golden Shield final and, with some luck, took first place. It took a lot of hard work from the whole team to get there.
 
 <figure>
-  <img src="/images/IMG_2768.jpeg" alt="Our team at the Golden Shield Award final">
+
+![Our team at the Golden Shield Award final](/images/IMG_2768.jpeg)
+
   <figcaption>Cybersecurity Skills Golden Shield Award Final, Nov 2023</figcaption>
 </figure>
 
 That same year, I also entered two short essay contests. One paper explored how ChatGPT affects vocational high school students' academic and career choices. The other used an anonymous online community as a case study of how social media platforms become breeding grounds for gender-based violence. Neither was especially polished, yet both received an Excellent rating. Even getting a mention would have been more than I'd hoped for.
 
 <figure>
-  <img src="/images/iShot_2026-07-05_04.10.28.png" alt="Short essay contest certificates">
+
+![Short essay contest certificates](/images/iShot_2026-07-05_04.10.28.png)
+
   <figcaption>Certificates from short essay contests, May & Dec 2023</figcaption>
 </figure>
 
 It was also during this time that the small studio I'd dreamed up in junior high slowly became a real business. I officially registered it as a company, set standards for each of our services, and gradually filled the server room with equipment of our own.
 
 <figure>
-  <img src="/images/2026-07-05_21.53.15.jpg" alt="Company registration information">
+
+![Company registration information](/images/2026-07-05_21.53.15.jpg)
+
   <figcaption>Company registration information, Aug 2024</figcaption>
 </figure>
 
@@ -104,7 +122,9 @@ In my final year of high school, he half-jokingly asked in a group chat whether 
 I still wonder why the interviewer, who's now my manager, decided to hire me. If you'd asked me how the interview went, I'd have called it a complete disaster. Maybe my mentor's recommendation got me through. In January 2024, I started my first "real" job as a network engineering intern.
 
 <figure>
-  <img src="/images/iShot_2026-07-05_04.03.21.png" alt="My first job offer letter">
+
+![My first job offer letter](/images/iShot_2026-07-05_04.03.21.png)
+
   <figcaption>My first job offer letter, Jan 19, 2024</figcaption>
 </figure>
 

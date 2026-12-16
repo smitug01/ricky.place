@@ -11,6 +11,7 @@ import { expressiveCodeOptions } from "./src/site.config";
 // Remark plugins
 import remarkDirective from "remark-directive"; /* Handle ::: directives as nodes */
 import { remarkAdmonitions } from "./src/plugins/remark-admonitions"; /* Add admonitions */
+import { remarkPostImages } from "./src/plugins/remark-post-images";
 import { remarkReadingTime } from "./src/plugins/remark-reading-time";
 
 // Rehype plugins
@@ -44,7 +45,7 @@ export default defineConfig({
 					},
 				],
 			],
-			remarkPlugins: [remarkReadingTime, remarkDirective, remarkAdmonitions],
+			remarkPlugins: [remarkReadingTime, remarkDirective, remarkAdmonitions, remarkPostImages],
 			remarkRehype: {
 				footnoteLabelProperties: {
 					className: [""],
